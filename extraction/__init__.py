@@ -1,0 +1,1 @@
+"""Extraction Django application."""

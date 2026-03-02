@@ -1,0 +1,8 @@
+"""App configuration for the extraction Django app."""
+from django.apps import AppConfig
+
+
+class ExtractionConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'extraction'
+    verbose_name = 'Data Extraction Service'
